@@ -1,0 +1,15 @@
+TableName,Key,Winner,Metric,Value
+BestVarianceReductionPerOption,ArithmeticAsian,AntiThetic,RMSE,0.00558085
+BestVarianceReductionPerOption,GeometricAsian,AntiThetic,RMSE,0.00279908
+BestVarianceReductionPerOption,Barrier,Stratified,RMSE,0.00852044
+BestVarianceReductionPerOption,Lookback,AntiThetic,RMSE,0.262361
+BestRNGPerOption,ArithmeticAsian,HaltonQMC,RMSE,0.0109916
+BestRNGPerOption,GeometricAsian,HaltonQMC,RMSE,0.00065933
+BestRNGPerOption,Barrier,HaltonQMC,RMSE,0.0154374
+BestRNGPerOption,Lookback,MersenneTwister,RMSE,0.261823
+BestEnginePerOption,ArithmeticAsian,ExoticBS,RMSE,0.0109916
+BestEnginePerOption,GeometricAsian,ExoticBS,RMSE,0.00065933
+BestEnginePerOption,Barrier,ExoticBS,RMSE,0.0154374
+BestEnginePerOption,Lookback,ControlVariate,RMSE,0.261823
+HardestOptionToPrice,Overall,Lookback,BestNaiveRMSE,0.261823
+FastestMethodTo2SignificantFigures,Overall,ArithmeticAsian:NaiveMonteCarlo_ExoticBS,PathsDates,1000@12
